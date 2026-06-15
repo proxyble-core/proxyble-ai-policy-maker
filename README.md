@@ -1,6 +1,6 @@
 # Proxyble AI Policy Maker
 
-Proxyble AI Policy Maker helps you use Codex to create real-time threat-detection policies for Proxyble, a production-grade software package for protecting APIs, web applications, and TCP endpoints.
+Proxyble AI Policy Maker helps you use Codex to create real-time threat-detection policies for [Proxyble](https://github.com/proxyble-core/proxyble), a production-grade software package for protecting APIs, web applications, and TCP endpoints.
 
 When Proxyble is paired with the RioDB stream processing engine, it can analyze traffic as it happens, detect threats, and emit mitigation rules immediately. Those real-time analytics policies are written as RioDB SQL files, which means good policies require both cybersecurity judgment and RioSQL syntax knowledge.
 
@@ -69,10 +69,11 @@ If you do not know the numbers yet, Codex can create conservative starter thresh
 
 ## Where Files Go
 
-Reusable RioSQL templates live in:
+Generated sql files should go into:
 
 ```text
 templates/RioSQL/
+templates/RioSQL/policies/
 ```
 
 Common file roles:
@@ -107,3 +108,25 @@ Generated policies should be reviewed against your actual HAProxy log format bef
 Some policies require HTTP visibility. If Proxyble is running TCP or TLS passthrough, Codex should use only L4-safe signals and rules.
 
 When Codex creates a reusable policy template, it should also update `templates/RioSQL/policies.json` so the policy can be discovered and deployed later.
+
+## Getting Help
+
+#### Community Support
+
+[Proxyble on Reddit](https://www.reddit.com/r/proxyble/)
+
+
+#### RioDB Documentation
+
+The `templates/` folder includes RioDB RioSQL files. For advanced RioDB
+documentation, visit:
+
+https://www.riodb.co/docs/
+
+## About Us
+
+https://www.proxyble.com/
+
+Proxyble Core is open source and avaialable at:
+
+https://github.com/proxyble-core/proxyble
